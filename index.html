@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>CRUD</title>
+</head>
+<body>
+
+    <div class="form-info">
+    <h1>Student Management</h1>
+    <form action="">
+        <input id="student-id"  type="text" placeholder="Student ID" required>
+        <input id="student-name" type="text" placeholder="Student Name" required>
+        <input id="student-dob" type="text" placeholder="Student Date of Birth" required>
+        <select name="" id="student-gender" required>
+            <option value="" disabled selected>Select Gender</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+        </select>
+    </form>
+
+    <button id="add-btn">Add Student</button>
+
+    <table id="student-info">
+      <tr>
+         <th>ID</th>
+         <th>Name</th>
+         <th>DOB</th>
+         <th>Gender</th>
+         <th>Actions</th>
+      </tr>
+
+      <tbody id="student-data">
+        <!-- <td>01</td>
+        <td>Sok Dara</td>
+        <td>25/07/2000</td>
+        <td>Male</td>
+        <td>
+          <i class="fa-regular fa-pen-to-square"></i>
+          <i class="fa-solid fa-trash"></i>
+        </td> -->
+       
+      </tbody>
+    </table>
+
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

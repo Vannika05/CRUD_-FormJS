@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    padding: 20px 50px;
+}
+
+.form-info{
+    border: 1px solid gray;
+    width: 600px;
+    height: auto;
+    padding: 0px 20px;
+}
+
+ .form-info form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 500px;
+        padding: 10px 0;
+}
+
+
+input{
+    outline: none;
+    padding: 10px;
+}
+
+ select{
+    outline: none;
+    padding: 10px;
+}
+
+button{
+    border: none;
+    outline: none;
+    background-color: green;
+    color: white;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    transition: all 0.3ms ease-in-out;
+}
+
+button:hover{
+    background-color: rgb(25, 96, 25);
+    cursor: pointer;
+}
+
+#student-info{
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    margin: 10px 0px
+}
+#student-info th{
+    background-color: rgb(215, 213, 213);
+}
+
+#student-info th,
+#student-info td{
+    border: 1px solid gray;
+    padding: 10px;
+    text-align: center;
+}
+
+#student-data td i{
+    padding: 10px;
+    background-color: green;
+    color: white;
+}
+
+#student-data td i:hover{
+    background-color: rgb(25, 96, 25);
+    cursor: pointer;
+}
+
+
+
